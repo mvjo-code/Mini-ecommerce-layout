@@ -9,11 +9,11 @@ html{
 body{
     margin: 0 3em;
     padding: 0EM;
-    background: #07e5ea;
+    background: #07e6ea6e;
     border: 4px solid #07e5ea;
     box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
    position: relative;
-   border: 1px solid red;
+   border: 1px solid rgba(3, 52, 6, 0.137);
 
 }
 main{
@@ -163,7 +163,7 @@ main h1{
     transition: 0.2s ease-in-out;
 }
 main h1:hover{
-   color: #1c464c;
+   color: #ffffffd5;
 }
 .cards{
     display: grid;
