@@ -1,4 +1,4 @@
-# <img src="https://icongr.am/feather/shopping-bag.svg?size=30&color=bd93f9" align="center" alt="bag" /> Mini Ecommerce - Interface Completa
+# <img src="https://icongr.am/feather/shopping-bag.svg?size=30&color=bd93f9" align="center" alt="bag" /> Mini Ecommerce - Layout de Produtos
 
 > **Resumo:** Front-end de um e-commerce contendo **Landing Page, Vitrine de Produtos e Tela de Login**, com foco em design responsivo da tela de exibição dos cards e navegação entre páginas.
 
